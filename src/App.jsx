@@ -8,12 +8,11 @@ import GenerateQuiz from "./pages/GenerateQuiz";
 import Quiz from "./pages/Quiz";
 import History from "./pages/history/History";
 import Leaderboard from "./pages/leaderboard/Leaderboard";
-import Result from "./pages/result";
 import { isAuthenticated } from "./services/authService";
 import OtpVerification from "./pages/auth/OtpVerification";
 import ForgotPassword from "./pages/auth/ForgotPassword";
 import ResetPassword from "./pages/auth/ResetPassword";
-
+import Result from "./pages/Result";
 
 
 function App() {
