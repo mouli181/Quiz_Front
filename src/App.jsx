@@ -12,7 +12,7 @@ import { isAuthenticated } from "./services/authService";
 import OtpVerification from "./pages/auth/OtpVerification";
 import ForgotPassword from "./pages/auth/ForgotPassword";
 import ResetPassword from "./pages/auth/ResetPassword";
-import Result from "./pages/Result";
+import Result from "./pages/Result"; 
 
 
 function App() {
